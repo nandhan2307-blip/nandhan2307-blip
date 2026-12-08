@@ -1,8 +1,8 @@
 # Hi, I'm Nandhan 👋
 
-**Computer Vision · AI/ML · Full-Stack Development**
+**Founder @ REFLO Digital · CS Engineering Student · Google Cloud & NVIDIA Community Member**
 
-B.E. CSE student at PPG Institute of Technology and founder of **[REFLO Digital](https://reflo-digital.vercel.app)**, a digital creative agency. I build multimodal AI apps, web products and creative work.
+I build multimodal AI apps, secure web products and creative brands. Currently a B.E. CSE student at PPG Institute of Technology, and founder of **[REFLO Digital](https://reflo-digital.vercel.app)**, a digital creative agency built on one idea: *Reflect your business.*
 
 > *Thinking Beyond Syntax.*
 
@@ -19,16 +19,23 @@ B.E. CSE student at PPG Institute of Technology and founder of **[REFLO Digital]
 
 ## 💼 Experience
 
-- **Department Secretary, CSE** · PPG Institute of Technology (elected, Sep 2026 – present)
-- **Software Development Intern** · Cognifyz IT Solutions (Sep – Oct 2026, remote)
-- **Cyber Security Intern** · Prompt Infotech (Dec 2025)
-- **Founder & CEO** · REFLO Digital: web, brand, content and creative promotion for businesses
+**Founder · REFLO Digital** (Oct 2026 – present)
+Digital creative agency serving businesses across India. 20+ clients served with reel editing. Services: content (reels, video, photography, motion graphics), web (sites, landing pages, web apps), brand (logos, identity, social creatives) and monthly social media management.
+
+**Department Secretary, CSE · PPG Institute of Technology** (Sep 2026 – present)
+Elected to represent CSE students, coordinate between students and faculty, and run department events and initiatives.
+
+**Software Development Intern · Cognifyz IT Solutions** (Sep – Oct 2026)
+Python development, debugging and the full workflow from requirements to testing. Completed with an internship certificate.
+
+**Cyber Security Intern · Prompt Infotech** (Dec 2025)
+Network security, ethical hacking fundamentals, traffic analysis, OSINT, reconnaissance, vulnerability assessment and email security validation using Wireshark, Kali Linux, Packet Tracer, Shodan, VirusTotal and WHOIS.
 
 ## 🏆 Highlights
 
 - Built **PAALAM** in a 36-hour hackathon: GDG Tech for Good 2026 (Team The Conquerors)
 - Led social media and Fine Arts Club coverage for the college fest **Mega Mass 2k26**
-- Edited reels and videos for 20+ clients
+- Member of the **Google Cloud** and **NVIDIA** developer communities
 
 ## 🛠️ Tech stack
 
@@ -42,13 +49,20 @@ B.E. CSE student at PPG Institute of Technology and founder of **[REFLO Digital]
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
 
-**Also working with:** YOLO · Tesseract OCR · FAISS · RAG · Sentence Transformers · Pytest · UI/UX · Video Editing
+**AI & ML:** Computer Vision · Vision-Language Models · NLP · RAG · Object Detection · Neural Networks · Prompt Engineering · Claude Code
+**Security:** Ethical Hacking Fundamentals · Wireshark · OSINT · Vulnerability Assessment · TCP/IP
+**Creative:** Premiere Pro · Lightroom · Canva · CapCut · UI/UX · Digital Branding
 
 ## 🎯 Currently
 
 - Improving NandVision (source citations, better document extraction)
+- Learning through the Google Cloud and NVIDIA communities
 - Making open-source contributions
 - Building my personal portfolio site
 
