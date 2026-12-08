@@ -59,6 +59,22 @@ Network security, ethical hacking fundamentals, traffic analysis, OSINT, reconna
 **Security:** Ethical Hacking Fundamentals · Wireshark · OSINT · Vulnerability Assessment · TCP/IP
 **Creative:** Premiere Pro · Lightroom · Canva · CapCut · UI/UX · Digital Branding
 
+## 🎓 Certifications
+
+<details>
+<summary><b>View all 22 certifications</b></summary>
+
+- **Anthropic:** Claude 101 · Claude Code 101 · Claude Code in Action · Introduction to Claude Cowork
+- **OpenCV University:** OpenCV Bootcamp · PyTorch · Vision Language Models · Python for Beginners
+- **OpenAI:** AI Foundations
+- **NVIDIA:** DLI Fundamentals of Deep Learning · Google Cloud & NVIDIA Community Member
+- **AWS:** Cloud Practitioner Essentials
+- **Data & Process:** Infosys Springboard Data Science · Celonis Process Mining Audit Professional
+- **Job simulations (Forage):** BCG X GenAI · Tata Cybersecurity Analyst
+- **Other:** TCS iON Career Edge · HP LIFE Critical Thinking in the AI Era · Prompt Engineering for ChatGPT (Great Learning) · Accenture UX · GDG Build with AI Hackathon · Prompt Infotech Cyber Security Internship
+
+</details>
+
 ## 🎯 Currently
 
 - Improving NandVision (source citations, better document extraction)
