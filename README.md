@@ -14,7 +14,7 @@
 <img src="https://raw.githubusercontent.com/nandhan2307-blip/nandhan2307-blip/output/github-snake.svg" alt="snake" width="100%" />
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=nandhan2307-blip&show_icons=true&theme=tokyonight" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nandhan2307-blip&theme=tokyonight" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
